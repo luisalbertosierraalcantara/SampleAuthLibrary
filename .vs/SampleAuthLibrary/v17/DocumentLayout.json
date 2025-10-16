@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|c:\\users\\lsierra\\downloads\\nugetlocal\\nugetlocal\\src-luis\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|solutionrelative:properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|c:\\users\\lsierra\\downloads\\nugetlocal\\nugetlocal\\src-luis\\sampleauthlibrary.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|solutionrelative:sampleauthlibrary.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|c:\\users\\lsierra\\downloads\\nugetlocal\\nugetlocal\\src-luis\\sampleauthlibrary\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|solutionrelative:sampleauthlibrary\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|c:\\users\\lsierra\\downloads\\nugetlocal\\nugetlocal\\src-luis\\sampleauthlibrary\\authlibraryhostingstartup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|solutionrelative:sampleauthlibrary\\authlibraryhostingstartup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|c:\\users\\lsierra\\downloads\\nugetlocal\\nugetlocal\\src-luis\\sampleauthlibrary\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|solutionrelative:sampleauthlibrary\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|c:\\users\\lsierra\\downloads\\nugetlocal\\nugetlocal\\src-luis\\database\\sqlserverdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|solutionrelative:database\\sqlserverdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|c:\\users\\lsierra\\downloads\\nugetlocal\\nugetlocal\\src-luis\\middleware\\tokenmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|solutionrelative:middleware\\tokenmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|c:\\users\\lsierra\\downloads\\nugetlocal\\nugetlocal\\src-luis\\sampleauthlibrary\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|solutionrelative:sampleauthlibrary\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|c:\\users\\lsierra\\downloads\\nugetlocal\\nugetlocal\\src-luis\\sampleauthlibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2015913D-9A67-0D5C-D9A2-35D108B49A75}|SampleAuthLibrary.csproj|solutionrelative:sampleauthlibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T16:46:34.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\SampleAuthLibrary\\AuthService.cs",
+              "RelativeDocumentMoniker": "SampleAuthLibrary\\AuthService.cs",
+              "ToolTip": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\SampleAuthLibrary\\AuthService.cs",
+              "RelativeToolTip": "SampleAuthLibrary\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T16:36:01.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthLibraryHostingStartup.cs",
+              "DocumentMoniker": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\SampleAuthLibrary\\AuthLibraryHostingStartup.cs",
+              "RelativeDocumentMoniker": "SampleAuthLibrary\\AuthLibraryHostingStartup.cs",
+              "ToolTip": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\SampleAuthLibrary\\AuthLibraryHostingStartup.cs",
+              "RelativeToolTip": "SampleAuthLibrary\\AuthLibraryHostingStartup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T16:26:53.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServiceCollectionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\SampleAuthLibrary\\ServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "SampleAuthLibrary\\ServiceCollectionExtensions.cs",
+              "ToolTip": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\SampleAuthLibrary\\ServiceCollectionExtensions.cs",
+              "RelativeToolTip": "SampleAuthLibrary\\ServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T16:26:16.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SqlServerDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\Database\\SqlServerDbContext.cs",
+              "RelativeDocumentMoniker": "Database\\SqlServerDbContext.cs",
+              "ToolTip": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\Database\\SqlServerDbContext.cs",
+              "RelativeToolTip": "Database\\SqlServerDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T16:25:17.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TokenMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\Middleware\\TokenMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\TokenMiddleware.cs",
+              "ToolTip": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\Middleware\\TokenMiddleware.cs",
+              "RelativeToolTip": "Middleware\\TokenMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T16:23:17.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\SampleAuthLibrary\\IAuthService.cs",
+              "RelativeDocumentMoniker": "SampleAuthLibrary\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\SampleAuthLibrary\\IAuthService.cs",
+              "RelativeToolTip": "SampleAuthLibrary\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T16:21:11.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SampleAuthLibrary",
+              "DocumentMoniker": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\SampleAuthLibrary.csproj",
+              "RelativeDocumentMoniker": "SampleAuthLibrary.csproj",
+              "ToolTip": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\SampleAuthLibrary.csproj",
+              "RelativeToolTip": "SampleAuthLibrary.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-16T16:19:24.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SampleAuthLibrary",
+              "DocumentMoniker": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\SampleAuthLibrary.csproj",
+              "RelativeDocumentMoniker": "SampleAuthLibrary.csproj",
+              "ToolTip": "C:\\Users\\LSierra\\Downloads\\NuGetLocal\\NuGetLocal\\src-luis\\SampleAuthLibrary.csproj",
+              "RelativeToolTip": "SampleAuthLibrary.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-16T16:19:29.295Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
